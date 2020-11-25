@@ -1,5 +1,7 @@
 These are the steps used to create the first OWP GitHub for leadership primer.
 
+Give participants write access to the repository.
+
 Create a Milestone for the delivery of the primer.
 
 Create 5 issues, linked to the above milestone:
